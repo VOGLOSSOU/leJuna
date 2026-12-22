@@ -114,9 +114,9 @@ const ECOSYSTEM: { icon: IconName; title: string; text: string; examples?: strin
 
 const ROADMAP: { icon: IconName; title: string; text: string }[] = [
   { icon: 'moon', title: 'Plusieurs types de Juna', text: 'Déjeuner, dîner, et des durées différentes selon ton rythme.' },
-  { icon: 'map', title: 'Calavi et Cotonou', text: 'Après Lokossa, ville pilote, le Juna arrive dans de nouvelles villes.' },
+  { icon: 'map', title: 'Cotonou, ville pilote', text: 'Le Juna démarre à Cotonou, au Bénin, avec ses premiers restaurants partenaires.' },
   { icon: 'users', title: 'Le Juna pour les pros', text: 'Salariés et administrations : une équipe dédiée pour les entreprises.' },
-  { icon: 'globe', title: 'Puis l’Afrique de l’Ouest', text: 'Couverture nationale, puis Côte d’Ivoire, Sénégal et au-delà.' },
+  { icon: 'globe', title: 'Bientôt, toute l’Afrique', text: 'Depuis le Bénin, le Juna s’étendra bientôt à tout le continent.' },
 ];
 
 const AUDIENCE: { icon: IconName; title: string; text: string; tag?: string }[] = [
