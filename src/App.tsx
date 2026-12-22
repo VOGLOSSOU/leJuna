@@ -222,7 +222,7 @@ export function App() {
                 <li><b>Soyez payé chaque soir</b>Tout l’argent des commandes livrées de la journée, en une fois.</li>
               </ol>
               <p className="resto-small">Du vendeur de riz du quartier au maquis traditionnel, jusqu’au restaurant haut de gamme : ce qui compte, ce sont les plats que nos utilisateurs veulent manger.</p>
-              <a className="btn btn-light btn-lg" href={LINKS.web} target="_blank" rel="noreferrer">Rejoindre Juna Eats<Icon name="arrow" /></a>
+              <a className="btn btn-light btn-lg" href={LINKS.providerRegister} target="_blank" rel="noreferrer">Devenir prestataire<Icon name="arrow" /></a>
             </Reveal>
             <Reveal className="resto-visual" delay={120}>
               <div className="payout">
@@ -352,7 +352,7 @@ export function App() {
             <p>Un Juna, plusieurs restos,<br />les plats que tu veux.</p>
           </div>
           <div><span>Découvrir</span><a href="#juna">Le Juna</a><a href="#essayer">Essayer un Juna</a><a href="#autour">Autour du Juna</a><a href="#questions">Questions</a></div>
-          <div><span>Juna Eats</span><a href={LINKS.playStore} target="_blank" rel="noreferrer">Application Android</a><a href={LINKS.web} target="_blank" rel="noreferrer">junaeats.com</a><a href={LINKS.qresto} target="_blank" rel="noreferrer">Juna QResto</a></div>
+          <div><span>Juna Eats</span><a href={LINKS.playStore} target="_blank" rel="noreferrer">Application Android</a><a href={LINKS.web} target="_blank" rel="noreferrer">junaeats.com</a><a href={LINKS.providerRegister} target="_blank" rel="noreferrer">Devenir prestataire</a><a href={LINKS.qresto} target="_blank" rel="noreferrer">Juna QResto</a></div>
         </div>
         <div className="footer-bottom">
           <span>© {new Date().getFullYear()} Juna Eats · ExternaLux6, Bénin</span>

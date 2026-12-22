@@ -4,6 +4,7 @@
 export const LINKS = {
   playStore: 'https://play.google.com/store/apps/details?id=com.junaeats.app',
   web: 'https://junaeats.com',
+  providerRegister: 'https://junaeats.com/auth/provider/register',
   qresto: 'https://qresto.junaeats.com',
 };
 
@@ -62,5 +63,5 @@ export const FAQ: [string, string][] = [
   ['Et si le restaurant refuse ou annule ma commande ?', 'Le plat est rendu sur ton Juna. Tu peux le recommander, chez le même restaurant ou un autre.'],
   ['Que se passe-t-il si je ne confirme pas la réception ?', 'Si tu ne confirmes pas, n’annules pas et ne contactes pas le service client, la commande est considérée comme reçue 8 heures après avoir été passée. Tu en es informé à l’avance.'],
   ['J’ai un iPhone, je peux utiliser Juna ?', 'Oui. L’application Android est sur le Play Store, et la plateforme web junaeats.com est accessible depuis un iPhone.'],
-  ['Je suis restaurateur, qu’est-ce que je dois faire ?', 'T’inscrire et ajouter tes plats, comme sur Juna Eats. Juna Eats choisit les plats qui entrent dans ses pass, tu reçois des commandes normales et tu es payé chaque soir : 95 % du prix de chacun de tes plats livrés.'],
+  ['Je suis restaurateur, qu’est-ce que je dois faire ?', 'T’inscrire comme prestataire sur junaeats.com et ajouter tes plats, comme sur Juna Eats. Juna Eats choisit les plats qui entrent dans ses pass, tu reçois des commandes normales et tu es payé chaque soir : 95 % du prix de chacun de tes plats livrés.'],
 ];

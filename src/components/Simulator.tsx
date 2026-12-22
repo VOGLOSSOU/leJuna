@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react';
-import { DISHES, type Dish } from '../data';
+import { DISHES, LINKS, type Dish } from '../data';
 import { Icon } from './Icon';
 
 const TOTAL_PLATES = 6;
@@ -126,7 +126,10 @@ export function Simulator() {
             <b>Juna terminé : 6 plats, {restaurants} restaurant{restaurants > 1 ? 's' : ''}, {skipped} jour{skipped > 1 ? 's' : ''} sauté{skipped > 1 ? 's' : ''}.</b>
             <small>Aucun repas perdu, aucun jour imposé. Tu en reprends un quand tu veux.</small>
           </div>
-          <button type="button" className="btn btn-primary btn-sm" onClick={reset}>Prendre un nouveau Juna</button>
+          <div className="sim-done-actions">
+            <a className="btn btn-primary btn-sm" href={LINKS.playStore} target="_blank" rel="noreferrer">Prendre mon vrai Juna</a>
+            <button type="button" className="sim-done-reset" onClick={reset}>Rejouer</button>
+          </div>
         </div>
       )}
     </div>
