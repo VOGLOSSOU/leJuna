@@ -1,0 +1,1 @@
+{"root":["./src/App.tsx","./src/data.ts","./src/main.tsx","./src/components/Hero.tsx","./src/components/HowItWorks.tsx","./src/components/Icon.tsx","./src/components/Interactive.tsx","./src/components/Reveal.tsx","./src/components/Simulator.tsx","./vite.config.ts"],"version":"5.9.3"}
