@@ -34,7 +34,7 @@ export function Simulator() {
     setOrders(next);
     const left = TOTAL_PLATES - Object.keys(next).length;
     setMessage(left
-      ? `${dish.name}, chez ${dish.restaurant}, le ${longFormat.format(dates[selected])}. Plus que ${left} plat${left > 1 ? 's' : ''}.`
+      ? `${dish.name} (${dish.restaurant}), le ${longFormat.format(dates[selected])}. Plus que ${left} plat${left > 1 ? 's' : ''}.`
       : 'Ton Juna est entièrement utilisé. Tu peux en racheter un quand tu veux.');
     const free = dates.findIndex((_, i) => i > selected && !next[i]);
     if (free >= 0) setSelected(free);

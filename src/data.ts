@@ -21,9 +21,9 @@ export const DISHES: Dish[] = [
   { id: 'poulet', name: 'Poulet braisé & accompagnement', restaurant: 'Chez Awa', image: '/images/plat-2.webp', tone: 'orange', tag: 'Le plus commandé' },
   { id: 'pate', name: 'Pâte & sauce légumes', restaurant: 'Maquis du Carrefour', image: '/images/plat-1.webp', tone: 'green', tag: 'Fait maison' },
   { id: 'feuilles', name: 'Sauce feuilles & fruits de mer', restaurant: 'La Table de Rose', image: '/images/plat-3.webp', tone: 'sand', tag: 'Spécialité' },
-  { id: 'riz', name: 'Riz au gras', restaurant: 'Saveurs du Quartier', tone: 'leaf', tag: 'Rapide' },
-  { id: 'atassi', name: 'Atassi & poisson frit', restaurant: 'Chez Awa', tone: 'sand', tag: 'Du mercredi' },
-  { id: 'amiwo', name: 'Amiwo & poulet', restaurant: 'Maquis du Carrefour', tone: 'orange', tag: 'Tradition' },
+  { id: 'riz', name: 'Riz au gras & poulet', restaurant: 'Saveurs du Quartier', image: '/images/riz-au-gras.webp', tone: 'leaf', tag: 'Rapide' },
+  { id: 'attieke', name: 'Attiéké & poulet braisé', restaurant: 'Chez Awa', image: '/images/attieke-poulet.webp', tone: 'sand', tag: 'Ivoirien' },
+  { id: 'kedjenou', name: 'Kedjenou de poulet', restaurant: 'Maquis du Carrefour', image: '/images/kedjenou.webp', tone: 'orange', tag: 'Ivoirien' },
 ];
 
 export const CLIENT_STEPS = [

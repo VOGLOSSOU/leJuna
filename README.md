@@ -29,3 +29,11 @@ npm run preview  # tester la version de production
 | `public/` | Logo, icônes, photos des plats (converties en WebP) |
 
 Les prix, plats et restaurants affichés sont des exemples illustratifs, signalés comme tels sur la page.
+
+## Crédits photos
+
+Trois photos viennent de Wikimedia Commons, sous licence Creative Commons. L'attribution est affichée en bas de la page et doit y rester :
+
+- `attieke-poulet.webp` : « Attieke and chicken », Prillytee, CC BY-SA 4.0
+- `riz-au-gras.webp` : « Jollof rice with boiled egg and fried chicken », daSupremo, CC BY-SA 4.0
+- `kedjenou.webp` : « Kedjenou », Serein, CC BY-SA 3.0

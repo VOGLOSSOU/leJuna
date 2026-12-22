@@ -15,7 +15,7 @@ const NAV = [
   ['#questions', 'Questions'],
 ];
 
-const MARQUEE = ['Riz au gras', 'Atassi', 'Amiwo', 'Poulet braisé', 'Pâte rouge', 'Igname pilée', 'Alloco', 'Ablo', 'Wassa-wassa', 'Sauce feuilles', 'Télibo', 'Poisson braisé'];
+const MARQUEE = ['Riz au gras', 'Attiéké', 'Atassi', 'Kedjenou', 'Amiwo', 'Poulet braisé', 'Foutou', 'Pâte rouge', 'Igname pilée', 'Alloco', 'Ablo', 'Garba', 'Wassa-wassa', 'Sauce feuilles', 'Télibo', 'Poisson braisé'];
 
 function Header() {
   const [open, setOpen] = useState(false);
@@ -359,6 +359,11 @@ export function App() {
           <span>Fait au Bénin, pour bien manger au quotidien.</span>
           <a href="#top">Retour en haut ↑</a>
         </div>
+        <p className="footer-credits">
+          Photos sous licence Creative Commons, via Wikimedia Commons : attiéké et poulet par Prillytee (<a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noreferrer">CC BY-SA 4.0</a>),
+          riz au gras par daSupremo (<a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noreferrer">CC BY-SA 4.0</a>),
+          kedjenou par Serein (<a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noreferrer">CC BY-SA 3.0</a>). Images redimensionnées.
+        </p>
       </footer>
       <MobileBar />
     </>
