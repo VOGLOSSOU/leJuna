@@ -125,12 +125,6 @@ const AUDIENCE: { icon: IconName; title: string; text: string; tag?: string }[] 
   { icon: 'map', title: 'Visiteurs de passage', text: 'En déplacement au Bénin, sans cuisine sous la main ? Plusieurs bonnes adresses dans un seul pass.' },
 ];
 
-const FOUNDERS = [
-  { initials: 'NV', name: 'Nathan VOGLOSSOU', role: 'Co-Founder & CEO, Lead Developer', text: 'Porte la vision et la stratégie, et développe la plateforme au quotidien.' },
-  { initials: 'JA', name: 'Junior AZONNOUDO', role: 'Co-Founder & CTO', text: 'À l’origine de l’idée avec Nathan, il définit les choix techniques et l’architecture.' },
-  { initials: 'FA', name: 'Frepel ASSAN', role: 'Co-Founder & CMO', text: 'Porte la communication, la visibilité et la croissance de Juna Eats.' },
-];
-
 export function App() {
   return (
     <>
@@ -309,28 +303,6 @@ export function App() {
                 ))}
               </ol>
             </Reveal>
-          </div>
-        </section>
-
-        {/* Histoire et équipe */}
-        <section className="section container story" id="histoire">
-          <Reveal className="story-quote">
-            <span className="eyebrow">NOTRE HISTOIRE</span>
-            <blockquote>« Voyageant léger, sans ustensiles de cuisine, on s’est vite retrouvés face à une question toute simple : où manger ? »</blockquote>
-            <p>Juna Eats est né d’un voyage à Lomé. D’abord des abonnements repas chez un cuisinier, puis, en écoutant le terrain, le Juna : la même idée, aider les gens à bien manger sans se prendre la tête, sous une forme plus libre.</p>
-            <div className="story-meta">
-              <span><Icon name="map" size={16} />Lokossa, ville pilote</span>
-              <span><Icon name="phone" size={16} />Application lancée fin juin 2026</span>
-              <span><Icon name="shield" size={16} />Porté par ExternaLux6, Bénin</span>
-            </div>
-          </Reveal>
-          <div className="founders">
-            {FOUNDERS.map((f, i) => (
-              <Reveal key={f.name} delay={i * 90} className="founder">
-                <span className="founder-avatar">{f.initials}</span>
-                <div><b>{f.name}</b><small>{f.role}</small><p>{f.text}</p></div>
-              </Reveal>
-            ))}
           </div>
         </section>
 

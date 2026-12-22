@@ -427,22 +427,6 @@ svg { flex-shrink: 0; }
 .roadmap b { color: var(--ink); font-size: 16px; }
 .roadmap p { color: var(--muted); font-size: 14px; line-height: 1.7; margin-top: 6px; }
 
-/* Histoire */
-.story { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 70px; align-items: center; }
-.story blockquote { font-size: clamp(26px, 3vw, 38px); line-height: 1.3; letter-spacing: -.03em; font-weight: 600; color: var(--ink); margin-top: 18px; }
-.story-quote > p { font-size: 17px; line-height: 1.85; color: var(--muted); margin-top: 22px; max-width: 560px; }
-.story-meta { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 26px; }
-.story-meta span { display: inline-flex; align-items: center; gap: 7px; font-size: 13px; font-weight: 600; color: var(--green); background: var(--green-surface); padding: 7px 13px; border-radius: 99px; }
-.founders { display: flex; flex-direction: column; gap: 14px; }
-.founder { display: flex; gap: 18px; padding: 22px; border-radius: 20px; background: #fff; border: 1px solid #E8ECE6; }
-.founder-avatar { flex: none; width: 54px; height: 54px; border-radius: 16px; display: grid; place-items: center; font-weight: 700; color: #fff; background: linear-gradient(135deg, var(--green-light), var(--green-dark)); }
-.founder:nth-child(2) .founder-avatar { background: linear-gradient(135deg, #F7834F, #C23F12); }
-.founder:nth-child(3) .founder-avatar { background: linear-gradient(135deg, #8DB360, #3F6A23); }
-.founder div { display: flex; flex-direction: column; line-height: 1.45; }
-.founder b { color: var(--ink); font-size: 16px; }
-.founder small { color: var(--green); font-weight: 600; font-size: 13px; }
-.founder p { color: var(--muted); font-size: 14px; line-height: 1.7; margin-top: 6px; }
-
 /* FAQ */
 .faq-section { background: #fff; border-top: 1px solid var(--line); }
 .faq-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: 80px; align-items: start; }
@@ -560,7 +544,6 @@ main { overflow-x: clip; }
   .audience-card.is-main { grid-column: 1 / -1; }
   .eco-qresto { grid-template-columns: 1fr; grid-template-areas: 'top' 'title' 'text' 'points' 'link'; padding: 30px; }
   .roadmap ol { grid-template-columns: 1fr 1fr; row-gap: 30px; }
-  .story { grid-template-columns: 1fr; gap: 40px; }
   .faq-layout { grid-template-columns: 1fr; gap: 30px; }
   .faq-layout > .reveal:first-child { position: static; }
   .final-card { grid-template-columns: 1fr; padding: 50px 40px 30px; }
