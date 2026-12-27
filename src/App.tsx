@@ -82,7 +82,8 @@ function MobileBar() {
   return (
     <div className={`mobile-bar${show ? ' is-shown' : ''}`} aria-hidden={!show}>
       <span><b>Un Juna, et c’est réglé.</b><small>Android et web</small></span>
-      <a className="btn btn-primary btn-md" href={LINKS.playStore} target="_blank" rel="noreferrer" tabIndex={show ? 0 : -1}>Obtenir mon Juna</a>
+      <a className="btn btn-primary btn-md" href={LINKS.playStore} target="_blank" rel="noreferrer" tabIndex={show ? 0 : -1}>Android</a>
+      <a className="btn btn-primary btn-md" href={LINKS.juna} tabIndex={show ? 0 : -1}>Sur le web</a>
     </div>
   );
 }
@@ -103,7 +104,7 @@ const PASS_FACTS: { icon: IconName; value: string; label: string; text: string }
   { icon: 'wallet', value: '6 000 F', label: 'payés une seule fois', text: 'En Mobile Money, au moment de l’achat.' },
   { icon: 'store', value: '6 plats', label: 'parmi 30 proposés', text: 'Par plusieurs restaurants de ta ville.' },
   { icon: 'heart', value: 'Ton choix', label: 'à chaque commande', text: 'Le même plat tous les jours, ou un différent à chaque fois.' },
-  { icon: 'calendar', value: '30 jours', label: 'de validité', text: 'Tu manges les jours que tu veux, tu sautes ceux que tu veux.' },
+  { icon: 'calendar', value: '30 jours', label: 'de validité', text: 'Dès le paiement. Tu choisis tes jours ; les crédits inutilisés expirent à la fin.' },
 ];
 
 const ECOSYSTEM: { icon: IconName; title: string; text: string; examples?: string[]; badge?: string; tone: string }[] = [
@@ -167,7 +168,7 @@ export function App() {
         {/* Simulateur */}
         <section className="section sim-section" id="essayer">
           <div className="container">
-            <SectionHead eyebrow="ESSAIE, C’EST GRATUIT" title="Prends ton Juna en main." sub="Sans rien payer." text="Place tes 6 plats sur 30 jours, change de restaurant, saute des jours, simule un refus. Tu verras : tu ne perds jamais un repas." />
+            <SectionHead eyebrow="ESSAIE, C’EST GRATUIT" title="Prends ton Juna en main." sub="Sans rien payer." text="Essaie 6 crédits sur 30 jours : plusieurs plats le même jour, des jours sans commande et des refus qui rendent le crédit. La validité commence au paiement. À l’expiration, les crédits restants sont perdus." />
             <Reveal><Simulator /></Reveal>
           </div>
         </section>
@@ -219,7 +220,7 @@ export function App() {
                 <li><b>Inscrivez-vous et ajoutez vos plats</b>Comme vous le faites déjà sur Juna Eats.</li>
                 <li><b>Juna Eats choisit les plats des pass</b>Vos plats sont mis en avant auprès des clients.</li>
                 <li><b>Recevez des commandes normales</b>Livraison ou retrait, selon ce que vous proposez.</li>
-                <li><b>Soyez payé chaque soir</b>Tout l’argent des commandes livrées de la journée, en une fois.</li>
+                <li><b>Recevez vos règlements regroupés</b>Après confirmation de réception et vérification, Juna Eats déclenche le règlement des commandes éligibles.</li>
               </ol>
               <p className="resto-small">Du vendeur de riz du quartier au maquis traditionnel, jusqu’au restaurant haut de gamme : ce qui compte, ce sont les plats que nos utilisateurs veulent manger.</p>
               <a className="btn btn-light btn-lg" href={LINKS.providerRegister} target="_blank" rel="noreferrer">Devenir prestataire<Icon name="arrow" /></a>
@@ -227,21 +228,21 @@ export function App() {
             <Reveal className="resto-visual" delay={120}>
               <div className="payout">
                 <span className="payout-big"><CountUp to={95} suffix=" %" /></span>
-                <p>de votre prix normal, sur chaque plat commandé.</p>
+                <p>de votre prix, pour chaque plat reçu et éligible au règlement. Juna Eats conserve 5 %.</p>
                 <div className="payout-example">
                   <span>Exemple : un plat à 1 000 F</span>
                   <div className="payout-bar"><i style={{ width: '95%' }} /></div>
-                  <div className="payout-legend"><b>950 F pour vous</b><small>versés le soir même</small></div>
+                  <div className="payout-legend"><b>950 F pour vous</b><small>après réception et vérification</small></div>
                 </div>
               </div>
               <div className="payout-card">
                 <span className="payout-card-icon"><Icon name="moon" /></span>
-                <div><b>Versement de ce soir</b><small>Toutes vos commandes livrées aujourd’hui</small></div>
-                <span className="payout-card-tag">Chaque soir</span>
+                <div><b>Règlement de vos commandes</b><small>Commandes reçues, vérifiées et regroupées</small></div>
+                <span className="payout-card-tag">Suivi par Juna</span>
               </div>
               <ul className="resto-rules">
                 <li><Icon name="undo" size={18} /><span><b>Commande refusée ou annulée ?</b> Le plat est rendu au client sur son Juna.</span></li>
-                <li><Icon name="clock" size={18} /><span><b>Pas de blocage :</b> sans confirmation, annulation ni réclamation, la commande est considérée comme reçue 8 h après avoir été passée.</span></li>
+                <li><Icon name="clock" size={18} /><span><b>Réception à confirmer :</b> automatiquement après 8 h seulement si le restaurant a accepté avant l’échéance, sans annulation ni réclamation ou blocage du support. Une acceptation tardive exige une confirmation du client ou l’aide du support.</span></li>
               </ul>
             </Reveal>
           </div>

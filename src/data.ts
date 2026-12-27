@@ -4,6 +4,7 @@
 export const LINKS = {
   playStore: 'https://play.google.com/store/apps/details?id=com.junaeats.app',
   web: 'https://junaeats.com',
+  juna: 'https://junaeats.com/juna',
   providerRegister: 'https://junaeats.com/auth/provider/register',
   qresto: 'https://qresto.junaeats.com',
 };
@@ -58,10 +59,12 @@ export const BEFORE_AFTER = {
 export const FAQ: [string, string][] = [
   ['C’est quoi, exactement, un Juna ?', 'Un pass repas créé et vendu par Juna Eats. Il couvre un nombre de plats défini, choisis parmi une sélection de plusieurs restaurants, et il est valable pendant une durée donnée. Selon le pass, il peut aussi inclure des jus, boissons, desserts ou compléments.'],
   ['Est-ce que je dois manger tous les jours ?', 'Non. Tu manges les jours que tu veux et tu peux en sauter autant que tu veux, tant que ton pass est valide. Aucun jour n’est imposé.'],
+  ['Quand commence et se termine mon pass ?', 'La validité commence au paiement réussi. À la date d’expiration, les crédits non utilisés sont perdus : ils ne sont ni reportés ni utilisables ensuite. Sauter un jour ne consomme aucun crédit.'],
+  ['Puis-je commander plusieurs plats le même jour ?', 'Oui, jusqu’à utiliser tous tes crédits le même jour si tu le souhaites. Chaque plat complet commandé réserve un crédit.'],
   ['Je peux prendre le même plat à chaque fois ?', 'Oui. Le même plat tous les jours ou un plat différent à chaque fois : c’est toi qui choisis, parmi les plats que ton Juna contient.'],
   ['Comment je paie ?', 'Une seule fois, en Mobile Money, au moment d’acheter ton Juna dans l’application. Ensuite, tes commandes sont simplement déduites de ton pass.'],
   ['Et si le restaurant refuse ou annule ma commande ?', 'Le plat est rendu sur ton Juna. Tu peux le recommander, chez le même restaurant ou un autre.'],
-  ['Que se passe-t-il si je ne confirme pas la réception ?', 'Si tu ne confirmes pas, n’annules pas et ne contactes pas le service client, la commande est considérée comme reçue 8 heures après avoir été passée. Tu en es informé à l’avance.'],
+  ['Que se passe-t-il si je ne confirme pas la réception ?', 'La réception peut être confirmée automatiquement 8 heures après la commande, uniquement si le restaurant l’a acceptée avant cette échéance et qu’aucune annulation, réclamation ou mesure de blocage du support ne s’y oppose. Une commande jamais acceptée ne sera pas confirmée automatiquement. En cas d’acceptation après cette échéance, tu dois confirmer la réception ou contacter le support. Tu es informé de cette règle à l’avance.'],
   ['J’ai un iPhone, je peux utiliser Juna ?', 'Oui. L’application Android est sur le Play Store, et la plateforme web junaeats.com est accessible depuis un iPhone.'],
-  ['Je suis restaurateur, qu’est-ce que je dois faire ?', 'T’inscrire comme prestataire sur junaeats.com et ajouter tes plats, comme sur Juna Eats. Juna Eats choisit les plats qui entrent dans ses pass, tu reçois des commandes normales et tu es payé chaque soir : 95 % du prix de chacun de tes plats livrés.'],
+  ['Je suis restaurateur, qu’est-ce que je dois faire ?', 'T’inscrire comme prestataire sur junaeats.com et ajouter tes plats, comme sur Juna Eats. Juna Eats choisit les plats qui entrent dans ses pass, tu reçois des commandes normales et tu touches 95 % du prix de tes plats dont la réception est confirmée. Juna Eats conserve 5 %. Un administrateur regroupe les commandes éligibles et déclenche le versement ou enregistre un règlement externe, après vérification. Aucun versement automatique chaque soir n’est garanti.'],
 ];

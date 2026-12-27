@@ -62,8 +62,9 @@ export function Hero() {
         </p>
         <div className="hero-actions">
           <a className="btn btn-primary btn-lg" href={LINKS.playStore} target="_blank" rel="noreferrer">
-            <Icon name="play" />Télécharger l’application
+            <Icon name="play" />Application Android
           </a>
+          <a className="btn btn-outline btn-lg" href={LINKS.juna}>Découvrir les pass sur le web</a>
           <a className="btn btn-ghost btn-lg" href="#essayer">Essayer un Juna<Icon name="arrow" /></a>
         </div>
         <ul className="hero-proof">
